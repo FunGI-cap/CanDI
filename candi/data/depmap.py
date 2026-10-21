@@ -8,8 +8,8 @@ from tqdm import tqdm
 from ._database import CancerDataNamespace
 
 LATEST_VERSION = "26Q1"
-FILES_URL = 'https://depmap.org/portal/api/download/files'
-
+# FILES_URL = 'https://depmap.org/portal/api/download/files'
+FILES_URL = os.path.join(os.path.dirname(__file__), 'downloads.csv') # Local CSV file containing dataset metadata and URLs located next to this module
 
 class DepMapAPI:
     """
