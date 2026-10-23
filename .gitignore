@@ -12,3 +12,4 @@ docs/output
 *.eggs
 
 *.csv.gz
+uv.lock

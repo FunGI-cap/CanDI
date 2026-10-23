@@ -7,7 +7,7 @@ name = "PyCanDI"
 version = "0.3.0"
 description = "A cancer data integration package"
 readme = "README.md"
-requires-python = ">=3.11,<4.0"
+requires-python = ">=3.12,<4.0"
 dependencies = [
     "pandas",
     "anndata",

@@ -83,6 +83,18 @@ class DepMapAPI:
         
         self._download_dataset(essential_urls, gzip=gzip)
 
+    def download_depmap_files(self, files, gzip=True):
+        urls = self._list_depmap_urls()
+        
+        for file in files:
+            if file in urls.index:
+                pass
+            else:
+                raise ValueError(f"Dataset `{file}` is not found for version {self.version}.")
+        
+        essential_urls = urls.loc[files,:]
+        self._download_dataset(essential_urls, gzip=gzip)
+
     def download_subset(self, subset_pattern, query_column='release', gzip=True):
         """Download a subset of datasets matching the given pattern.
         This is useful for downloading specific datasets, e.g. 

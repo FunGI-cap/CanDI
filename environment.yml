@@ -2,7 +2,7 @@ name: candi
 channels:
  - conda-forge
 dependencies:
- - python>=3.11,<4.0
+ - python>=3.12,<4.0
  - pandas<3.0
  - numpy
  - polars
